@@ -6,7 +6,7 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Psikotes-ku Papi Kostick</title>
+    <title>psikotes papikostik</title>
     <meta name="description" content="Ela Admin - HTML5 Admin Template">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -53,7 +53,7 @@
                     <li>
                         <a href="<?php echo base_url(); ?>"><i class="menu-icon fa fa-laptop"></i>Dashboard </a>
                     </li>
-                    <li class="menu-title">Papi Kostick</li><!-- /.menu-title -->
+                    <li class="menu-title">psikotes papikostik</li><!-- /.menu-title -->
                     <li>
                         <a href="#" onclick="mulai_tes();"> <i class="menu-icon ti-write"></i>Mulai Tes </a>
                     </li>
@@ -81,7 +81,7 @@
                     <div class="header-left">
                     <div class="user-area dropdown float-right">
                         <a href="#" class="dropdown-toggle active" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                            <img class="user-avatar rounded-circle" src="<?= base_url(); ?>images/admin.png" alt="User Avatar">
+                            <img class="user-avatar rounded-circle" src="<?= base_url(); ?>images/admin.svg" alt="User Avatar">
                         </a>
 
                         <div class="user-menu dropdown-menu">
@@ -186,7 +186,7 @@
                                          </div>
 
                                          <div class="text-right">
-                                            <button type="button" onclick="printJS({ printable: 'printJS-form', type: 'html', header: 'HASIL PSIKOTES PAPI KOSTICK' })" class="btn btn-info col-lg-2"><i class="fa fa-print"></i> Cetak</button>
+                                            <button type="button" onclick="printJS({ printable: 'printJS-form', type: 'html', header: 'HASIL PSIKOTES PAPIKOSTIK' })" class="btn btn-info col-lg-2"><i class="fa fa-print"></i> Cetak</button>
                                         </div>
                                     </div>
                                 </div>
@@ -209,7 +209,7 @@
                         Copyright &copy; <script>document.write(new Date().getFullYear());</script> Bayu Tutor
                     </div>
                     <div class="col-sm-6 text-right">
-                        PSIKOTES <a href="https://colorlib.com">PAPI KOSTICK</a>
+                        PSIKOTES <a href="https://colorlib.com">PAPIKOSTIK</a>
                     </div>
                 </div>
             </div>

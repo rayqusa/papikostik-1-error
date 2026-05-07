@@ -7,7 +7,7 @@
                         Copyright &copy; <script>document.write(new Date().getFullYear());</script> Bayu Tutor
                     </div>
                     <div class="col-sm-6 text-right">
-                        PSIKOTES <a href="https://colorlib.com">PAPI KOSTICK</a>
+                        PSIKOTES <a href="https://colorlib.com">PAPIKOSTIK</a>
                     </div>
                 </div>
             </div>
@@ -30,4 +30,3 @@
     <script src="<?php echo base_url('asset/vendor/bootstrap-select/js/bootstrap-select.js'); ?>"></script>
 
     <!--Local Stuff-->
-

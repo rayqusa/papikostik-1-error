@@ -67,7 +67,7 @@ class User extends CI_Controller
 
 		$waktu = array($waktu_mulai, $waktu_selesai);
 
-		//== Proses perhitungan PAPI KOSTICK ==//
+		//== Proses perhitungan PAPIKOSTIK ==//
 
 		$data = $this->User_model->ambilData('tbl_soal');
 

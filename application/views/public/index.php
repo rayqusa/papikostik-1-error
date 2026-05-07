@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Psikotes-ku</title>
+    <title>psikotes papikostik</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     
@@ -33,7 +33,7 @@
     
       <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
         <div class="container">
-          <a class="navbar-brand" href="">Psikotes-KU</a>
+          <a class="navbar-brand" href="">psikotes papikostik</a>
           <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="oi oi-menu"></span> Menu
           </button>
@@ -50,12 +50,12 @@
     
 
     <section class="home-slider owl-carousel">
-      <div class="slider-item" style="background-image: url('<?php echo base_url() ?>asset/images/background.jpg'); height: 800px;">
+      <div class="slider-item" style="background-image: url('<?php echo base_url() ?>asset/images/dummy.svg'); height: 800px;">
         <div class="overlay"></div>
         <div class="container">
           <div class="row slider-text align-items-center" data-scrollax-parent="true">
             <div class="col-md-6 col-sm-12 ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-             <h1 class="mb-4" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">Psikotes-ku </h1>
+             <h1 class="mb-4" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">psikotes papikostik</h1>
               <p class="mb-4">Psikotes merupakan serangkaian tes yang dilakukan oleh Psikolog (profesional) atas permintaan klien (individu atau organisasi) untuk memberikan gambaran utuh tentang aspek-aspek psikologis seseorang sesuai dengan kebutuhan dan keperluan klien</p>
               <!-- <p data-scrollax="properties: { translateY: '30%', opacity: 1.6 }"><a href="#" class="btn btn-primary px-4 py-3">Daftar Sekarang</a></p> -->
             </div>
@@ -189,7 +189,7 @@
           </form>
         </div>
         <div class="modal-footer">
-          <button class="btn btn-primary btn-icon-split" id="submit_login">
+          <button type="button" class="btn btn-primary btn-icon-split" id="submit_login">
             <span>
               <i class="icon icon-paper-plane"></i>
             </span>

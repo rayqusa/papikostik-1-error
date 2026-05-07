@@ -6,7 +6,7 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Psikotes-ku Papi Kostick</title>
+    <title>psikotes papikostik</title>
     <meta name="description" content="Ela Admin - HTML5 Admin Template">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -86,7 +86,7 @@
                     <div class="header-left">
                     <div class="user-area dropdown float-right">
                         <a href="#" class="dropdown-toggle active" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                            <img class="user-avatar rounded-circle" src="<?= base_url(); ?>images/admin.png" alt="User Avatar">
+                            <img class="user-avatar rounded-circle" src="<?= base_url(); ?>images/admin.svg" alt="User Avatar">
                         </a>
 
                         <div class="user-menu dropdown-menu">

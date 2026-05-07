@@ -1,5 +1,6 @@
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
+require_once APPPATH.'config/papi_env.php';
 
 /*
 | -------------------------------------------------------------------
@@ -75,11 +76,12 @@ $query_builder = TRUE;
 
 $db['default'] = array(
 	'dsn'	=> '',
-	'hostname' => 'localhost',
-	'username' => 'root',
-	'password' => '',
-	'database' => 'db_psikotes',
-	'dbdriver' => 'mysqli',
+	'hostname' => papi_env('DB_HOST', '127.0.0.1'),
+	'port' => papi_env('DB_PORT', '5432'),
+	'username' => papi_env('DB_USERNAME', 'papi'),
+	'password' => papi_env('DB_PASSWORD', ''),
+	'database' => papi_env('DB_DATABASE', 'papi'),
+	'dbdriver' => 'postgre',
 	'dbprefix' => '',
 	'pconnect' => FALSE,
 	'db_debug' => (ENVIRONMENT !== 'production'),

@@ -1,0 +1,1 @@
+window.RadarChart={draw:function(){}};

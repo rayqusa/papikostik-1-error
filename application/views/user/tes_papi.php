@@ -192,7 +192,7 @@
 			<div class="wrap-login100">
 				<div class="login100-form validate-form p-l-10 p-r-10 p-t-178">
 					<span class="login100-form-title">
-						PSIKOTES PAPI KOSTICK
+						PSIKOTES PAPIKOSTIK
 						<br><h5>Waktu anda <div id="waktu"></div></h5>
 					</span>
 
